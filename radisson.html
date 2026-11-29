@@ -60,7 +60,7 @@
     .container { max-width: 1160px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
     .label {
       font-size: 11px;
-      letter-spacing: .3em;
+      letter-spacing: .15em;
       text-transform: uppercase;
       color: var(--tan);
       display: block;
@@ -185,15 +185,15 @@
     .intro { padding: clamp(80px, 12vh, 120px) 0 clamp(60px, 8vh, 90px); }
     .intro-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(40px, 6vw, 100px); align-items: start; }
     .intro-heading {
-      font-size: clamp(32px, 4vw, 56px);
-      font-weight: 200;
+      font-size: clamp(40px, 5.5vw, 72px);
+      font-weight: 100;
       color: var(--dark);
-      line-height: 1.18;
+      line-height: 1.1;
       margin-top: 10px;
     }
     .intro-heading em { font-style: normal; color: var(--tan); }
     .intro-text {
-      font-size: 17px; line-height: 1.9;
+      font-size: 17px; line-height: 1.72;
       color: var(--mid); margin-bottom: 36px;
     }
     .stats-row {
@@ -217,7 +217,7 @@
       line-height: 1;
       margin-bottom: 4px;
     }
-    .stat-label { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--tan); }
+    .stat-label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--tan); }
     body.lang-ar .stat-label { letter-spacing: 0; font-size: 12px; }
 
     /* ── FULL IMAGE ───────────────────────────────── */
@@ -229,8 +229,8 @@
     .suites { padding: clamp(80px, 12vh, 120px) 0; }
     .suites-header { margin-bottom: 52px; }
     .suites-heading {
-      font-size: clamp(28px, 3.5vw, 48px);
-      font-weight: 200;
+      font-size: clamp(32px, 4.5vw, 60px);
+      font-weight: 100;
       color: var(--dark);
       margin-top: 10px;
     }
@@ -251,7 +251,7 @@
       color: var(--dark);
       line-height: 1;
     }
-    .suite-type { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--tan); margin-bottom: 10px; }
+    .suite-type { font-size: 11px; letter-spacing: .13em; text-transform: uppercase; color: var(--tan); margin-bottom: 10px; }
     body.lang-ar .suite-type { letter-spacing: 0; font-size: 12px; }
     .suite-right { text-align: left; flex-shrink: 0; }
     body.lang-ar .suite-right { text-align: right; }
@@ -265,7 +265,7 @@
     /* ── LOCATION ────────────────────────────────── */
     .location { padding: clamp(80px, 10vh, 110px) 0; border-top: 1px solid rgba(34,31,26,.08); border-bottom: 1px solid rgba(34,31,26,.08); }
     .location-header { margin-bottom: 52px; }
-    .loc-heading { font-size: clamp(28px, 3.5vw, 48px); font-weight: 200; color: var(--dark); margin-top: 10px; }
+    .loc-heading { font-size: clamp(28px, 3.5vw, 48px); font-weight: 300; color: var(--dark); margin-top: 10px; }
     .location-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
     .loc-item {
       padding: 36px 24px;
@@ -273,7 +273,7 @@
       text-align: center;
     }
     .loc-num { font-size: clamp(44px, 6vw, 72px); font-weight: 100; color: var(--dark); line-height: 1; }
-    .loc-unit { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--tan); margin: 6px 0 14px; }
+    .loc-unit { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--tan); margin: 6px 0 14px; }
     body.lang-ar .loc-unit { letter-spacing: 0; }
     .loc-name { font-size: 14px; color: var(--mid); line-height: 1.4; }
 
@@ -284,7 +284,7 @@
     /* ── AMENITIES ───────────────────────────────── */
     .amenities { padding: clamp(80px, 12vh, 120px) 0; }
     .amen-header { margin-bottom: 52px; }
-    .amen-heading { font-size: clamp(28px, 3.5vw, 48px); font-weight: 200; color: var(--dark); margin-top: 10px; }
+    .amen-heading { font-size: clamp(32px, 4.5vw, 60px); font-weight: 100; color: var(--dark); margin-top: 10px; }
     .amen-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
     .amen-item {
       display: flex; align-items: center; gap: 20px;
@@ -292,14 +292,14 @@
       border-bottom: 1px solid rgba(34,31,26,.08);
     }
     .amen-item:nth-last-child(-n+2) { border-bottom: none; }
-    .amen-num { font-size: 11px; letter-spacing: .2em; color: var(--tan); font-weight: 400; min-width: 24px; }
+    .amen-num { font-size: 11px; letter-spacing: .1em; color: var(--tan); font-weight: 400; min-width: 24px; }
     body.lang-ar .amen-num { letter-spacing: 0; }
     .amen-name { font-size: 16px; font-weight: 300; color: var(--dark); }
 
     /* ── BROCHURE ────────────────────────────────── */
     .brochure-section { padding: clamp(80px, 12vh, 120px) 0; background: var(--cream2); }
     .brochure-inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(48px, 6vw, 100px); align-items: center; }
-    .brochure-heading { font-size: clamp(28px, 3.5vw, 48px); font-weight: 200; color: var(--dark); line-height: 1.18; margin-top: 10px; margin-bottom: 20px; }
+    .brochure-heading { font-size: clamp(32px, 4vw, 56px); font-weight: 100; color: var(--dark); line-height: 1.1; margin-top: 10px; margin-bottom: 20px; }
     .brochure-desc { font-size: 16px; line-height: 1.85; color: var(--mid); margin-bottom: 36px; max-width: 440px; }
     .brochure-btn {
       display: inline-block;
@@ -317,8 +317,8 @@
       background: var(--cream);
     }
     .b-num { font-size: clamp(48px, 6vw, 72px); font-weight: 100; color: var(--dark); line-height: 1; }
-    .b-unit { font-size: .45em; color: var(--tan); font-weight: 400; }
-    .b-label { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--tan); margin-top: 8px; }
+    .b-unit { font-size: .45em; color: inherit; font-weight: 100; }
+    .b-label { font-size: 12px; letter-spacing: .11em; text-transform: uppercase; color: var(--tan); margin-top: 8px; }
     body.lang-ar .b-label { letter-spacing: 0; font-size: 13px; }
     @media (max-width: 768px) {
       .brochure-inner { grid-template-columns: 1fr; }
@@ -509,7 +509,7 @@
             <div class="stat-label"><span class="t-en">Residential Floors</span><span class="t-ar">أدوار سكنية</span></div>
           </div>
           <div class="stat">
-            <div class="stat-num">10<span style="font-size:.45em;color:var(--tan)">–15%</span></div>
+            <div class="stat-num">10–15<span style="font-size:.5em">%</span></div>
             <div class="stat-label"><span class="t-en">Expected Annual ROI</span><span class="t-ar">عائد سنوي متوقع</span></div>
           </div>
         </div>
@@ -702,7 +702,7 @@
       </div>
       <div class="brochure-right">
         <div class="brochure-stat">
-          <div class="b-num">10<span class="b-unit">–15%</span></div>
+          <div class="b-num">10–15<span class="b-unit">%</span></div>
           <div class="b-label"><span class="t-en">Expected Annual ROI</span><span class="t-ar">عائد سنوي متوقع</span></div>
         </div>
         <div class="brochure-stat">
