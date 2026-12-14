@@ -182,40 +182,37 @@
     .hero-cta:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.8); color: #fff; }
 
     /* ── INTRO ────────────────────────────────────── */
-    .intro { padding: clamp(80px, 12vh, 120px) 0 clamp(60px, 8vh, 90px); }
-    .intro-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(40px, 6vw, 100px); align-items: start; }
+    .intro { padding: clamp(80px, 12vh, 130px) 0 clamp(60px, 8vh, 90px); }
     .intro-heading {
-      font-size: clamp(40px, 5.5vw, 72px);
+      font-size: clamp(52px, 8vw, 108px);
       font-weight: 100;
       color: var(--dark);
-      line-height: 1.1;
-      margin-top: 10px;
+      line-height: .97;
+      letter-spacing: -.02em;
+      max-width: 820px;
+      margin-bottom: 36px;
     }
+    body.lang-ar .intro-heading { letter-spacing: 0; line-height: 1.1; }
     .intro-heading em { font-style: normal; color: var(--tan); }
     .intro-text {
       font-size: 17px; line-height: 1.72;
-      color: var(--mid); margin-bottom: 36px;
+      color: var(--mid); margin-bottom: 0;
+      max-width: 520px;
     }
     .stats-row {
       display: flex;
-      border-top: 1px solid rgba(34,31,26,.1);
-      padding-top: 32px;
-      gap: 0;
+      gap: clamp(32px, 5.5vw, 80px);
+      margin-top: 52px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(34,31,26,.08);
     }
-    .stat {
-      flex: 1;
-      padding-right: 32px;
-      border-right: 1px solid rgba(34,31,26,.1);
-    }
-    body.lang-ar .stat { padding-right: 0; padding-left: 32px; border-right: none; border-left: 1px solid rgba(34,31,26,.1); }
-    .stat:last-child { padding-right: 0; border: none; }
-    body.lang-ar .stat:last-child { padding-left: 0; }
+    .stat { flex: none; }
     .stat-num {
-      font-size: clamp(32px, 4vw, 52px);
-      font-weight: 200;
+      font-size: clamp(36px, 4.5vw, 56px);
+      font-weight: 100;
       color: var(--dark);
       line-height: 1;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
     .stat-label { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--tan); }
     body.lang-ar .stat-label { letter-spacing: 0; font-size: 12px; }
@@ -292,33 +289,33 @@
       border-bottom: 1px solid rgba(34,31,26,.08);
     }
     .amen-item:nth-last-child(-n+2) { border-bottom: none; }
-    .amen-num { font-size: 11px; letter-spacing: .1em; color: var(--tan); font-weight: 400; min-width: 24px; }
-    body.lang-ar .amen-num { letter-spacing: 0; }
-    .amen-name { font-size: 16px; font-weight: 300; color: var(--dark); }
+    .amen-num { display: none; }
+    .amen-name { font-size: 15px; font-weight: 300; color: var(--dark); line-height: 1.4; }
 
     /* ── BROCHURE ────────────────────────────────── */
-    .brochure-section { padding: clamp(80px, 12vh, 120px) 0; background: var(--cream2); }
-    .brochure-inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(48px, 6vw, 100px); align-items: center; }
-    .brochure-heading { font-size: clamp(32px, 4vw, 56px); font-weight: 100; color: var(--dark); line-height: 1.1; margin-top: 10px; margin-bottom: 20px; }
-    .brochure-desc { font-size: 16px; line-height: 1.85; color: var(--mid); margin-bottom: 36px; max-width: 440px; }
+    .brochure-section { padding: clamp(100px, 14vh, 160px) 0; background: var(--dark); }
+    .brochure-inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(60px, 8vw, 120px); align-items: center; }
+    .brochure-heading { font-size: clamp(32px, 4vw, 52px); font-weight: 100; color: var(--cream); line-height: 1.1; margin-bottom: 20px; }
+    .brochure-desc { font-size: 16px; line-height: 1.8; color: rgba(242,237,230,.45); margin-bottom: 36px; max-width: 400px; }
     .brochure-btn {
       display: inline-block;
       font-family: '29LT Azer', sans-serif;
-      font-size: 12px; letter-spacing: .28em; text-transform: uppercase;
+      font-size: 12px; letter-spacing: .22em; text-transform: uppercase;
       padding: 15px 44px;
-      background: var(--dark); color: var(--cream);
+      border: 1px solid rgba(242,237,230,.28);
+      color: var(--cream);
       text-decoration: none; transition: all .3s;
     }
     body.lang-ar .brochure-btn { letter-spacing: 0; font-size: 13px; }
-    .brochure-btn:hover { background: var(--brown); }
+    .brochure-btn:hover { background: var(--cream); color: var(--dark); border-color: var(--cream); }
     .brochure-right { display: flex; flex-direction: column; gap: 2px; }
     .brochure-stat {
-      padding: clamp(28px, 3vw, 44px) clamp(24px, 3vw, 40px);
-      background: var(--cream);
+      padding: clamp(32px, 4vw, 56px) clamp(28px, 3.5vw, 48px);
+      background: rgba(255,255,255,.05);
     }
-    .b-num { font-size: clamp(48px, 6vw, 72px); font-weight: 100; color: var(--dark); line-height: 1; }
-    .b-unit { font-size: .45em; color: inherit; font-weight: 100; }
-    .b-label { font-size: 12px; letter-spacing: .11em; text-transform: uppercase; color: var(--tan); margin-top: 8px; }
+    .b-num { font-size: clamp(80px, 11vw, 140px); font-weight: 100; color: var(--cream); line-height: .88; }
+    .b-unit { font-size: .32em; color: rgba(242,237,230,.5); font-weight: 100; }
+    .b-label { font-size: 12px; letter-spacing: .11em; text-transform: uppercase; color: rgba(242,237,230,.4); margin-top: 12px; }
     body.lang-ar .b-label { letter-spacing: 0; font-size: 13px; }
     @media (max-width: 768px) {
       .brochure-inner { grid-template-columns: 1fr; }
@@ -387,7 +384,6 @@
 
     /* ── RESPONSIVE ──────────────────────────────── */
     @media (max-width: 1024px) {
-      .intro-grid { grid-template-columns: 1fr; gap: 36px; }
       .foot-grid { grid-template-columns: 1fr 1fr; }
       .location-grid { grid-template-columns: repeat(3, 1fr); }
     }
@@ -401,12 +397,14 @@
       .img-pair { grid-template-columns: 1fr; }
       .img-pair img { height: 260px; }
       .suite-arrow { display: none; }
+      .intro-heading { font-size: clamp(44px, 10vw, 72px); }
     }
     @media (max-width: 540px) {
       .location-grid { grid-template-columns: 1fr 1fr; }
       .foot-grid { grid-template-columns: 1fr; gap: 28px; }
-      .stats-row { flex-wrap: wrap; gap: 0; }
-      .stat { border: none; padding: 16px 0; width: 50%; flex: none; border-bottom: 1px solid rgba(34,31,26,.08); }
+      .stats-row { flex-wrap: wrap; gap: 0; row-gap: 0; }
+      .stat { width: 50%; padding: 20px 0; border-bottom: 1px solid rgba(34,31,26,.08); }
+      .stat:nth-child(3), .stat:nth-child(4) { border-bottom: none; }
     }
   </style>
 </head>
@@ -479,23 +477,15 @@
 <!-- ══════════════ INTRO ══════════════ -->
 <section class="intro">
   <div class="container">
-    <div class="intro-grid">
-      <div class="reveal">
-        <span class="label">
-          <span class="t-en">The Project</span>
-          <span class="t-ar">المشروع</span>
-        </span>
-        <h2 class="intro-heading">
-          <span class="t-en-block">A world brand.<br>Steps from the <em>Haram.</em></span>
-          <span class="t-ar-block">علامة عالمية.<br>على خطوات من <em>الحرم.</em></span>
-        </h2>
-      </div>
-      <div class="reveal d1">
-        <p class="intro-text">
-          <span class="t-en">Hotel suites and apartments in Al Madinah Al Munawwarah, operated under the Radisson brand. Fully furnished, fully managed — available for ownership with a freehold title deed.</span>
-          <span class="t-ar">أجنحة وشقق فندقية في المدينة المنورة تحت إدارة علامة راديسون العالمية. مؤثَّثة بالكامل، تُدار بالكامل — متاحة للتملك بصك حر.</span>
-        </p>
-        <div class="stats-row">
+    <h2 class="intro-heading reveal">
+      <span class="t-en-block">A world brand.<br>Steps from the <em>Haram.</em></span>
+      <span class="t-ar-block">علامة عالمية.<br>على خطوات من <em>الحرم.</em></span>
+    </h2>
+    <p class="intro-text reveal d1">
+      <span class="t-en">Hotel suites and apartments in Al Madinah Al Munawwarah, operated under the Radisson brand. Fully furnished, fully managed — available for ownership with a freehold title deed.</span>
+      <span class="t-ar">أجنحة وشقق فندقية في المدينة المنورة تحت إدارة علامة راديسون العالمية. مؤثَّثة بالكامل، تُدار بالكامل — متاحة للتملك بصك حر.</span>
+    </p>
+    <div class="stats-row reveal d2">
           <div class="stat">
             <div class="stat-num">180</div>
             <div class="stat-label"><span class="t-en">Hotel Suites</span><span class="t-ar">جناح فندقي</span></div>
@@ -512,8 +502,6 @@
             <div class="stat-num">10–15<span style="font-size:.5em">%</span></div>
             <div class="stat-label"><span class="t-en">Expected Annual ROI</span><span class="t-ar">عائد سنوي متوقع</span></div>
           </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -527,10 +515,6 @@
 <section class="suites">
   <div class="container">
     <div class="suites-header reveal">
-      <span class="label">
-        <span class="t-en">The Suites</span>
-        <span class="t-ar">الأجنحة</span>
-      </span>
       <h2 class="suites-heading">
         <span class="t-en-block">Three suite categories</span>
         <span class="t-ar-block">ثلاث فئات من الأجنحة</span>
@@ -577,16 +561,6 @@
 <!-- ══════════════ LOCATION ══════════════ -->
 <section class="location">
   <div class="container">
-    <div class="location-header reveal">
-      <span class="label">
-        <span class="t-en">Location</span>
-        <span class="t-ar">الموقع</span>
-      </span>
-      <h2 class="loc-heading">
-        <span class="t-en-block">Everything within minutes</span>
-        <span class="t-ar-block">كل شيء في دقائق</span>
-      </h2>
-    </div>
     <div class="location-grid">
       <div class="loc-item reveal">
         <div class="loc-num">4</div>
@@ -626,47 +600,29 @@
 <!-- ══════════════ AMENITIES ══════════════ -->
 <section class="amenities">
   <div class="container">
-    <div class="amen-header reveal">
-      <span class="label">
-        <span class="t-en">Hotel Services</span>
-        <span class="t-ar">خدمات الفندق</span>
-      </span>
-      <h2 class="amen-heading">
-        <span class="t-en-block">Full hotel experience</span>
-        <span class="t-ar-block">تجربة فندقية متكاملة</span>
-      </h2>
-    </div>
-    <div class="amen-list reveal d1">
+    <div class="amen-list reveal">
       <div class="amen-item">
-        <span class="amen-num">01</span>
         <span class="amen-name"><span class="t-en">Hotel Lobby & 24/7 Reception</span><span class="t-ar">لوبي واستقبال على مدار الساعة</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">05</span>
         <span class="amen-name"><span class="t-en">Open Interior Courtyard</span><span class="t-ar">فناء داخلي مفتوح</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">02</span>
         <span class="amen-name"><span class="t-en">Restaurant & Full Kitchen</span><span class="t-ar">مطعم ومطبخ متكامل</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">06</span>
         <span class="amen-name"><span class="t-en">Retail Spaces at Ground Level</span><span class="t-ar">محلات تجارية بالدور الأرضي</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">03</span>
         <span class="amen-name"><span class="t-en">Health Club & Gym</span><span class="t-ar">نادٍ صحي وصالة رياضية</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">07</span>
         <span class="amen-name"><span class="t-en">Scheduled Transport to Haram</span><span class="t-ar">نقل منظّم إلى الحرم</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">04</span>
         <span class="amen-name"><span class="t-en">Freehold Ownership — Title Deed</span><span class="t-ar">تملك حر بصك ملكية</span></span>
       </div>
       <div class="amen-item">
-        <span class="amen-num">08</span>
         <span class="amen-name"><span class="t-en">14 Complimentary Nights per Year</span><span class="t-ar">14 ليلة مجانية سنوياً للمالك</span></span>
       </div>
     </div>
@@ -683,10 +639,6 @@
   <div class="container">
     <div class="brochure-inner reveal">
       <div class="brochure-left">
-        <span class="label">
-          <span class="t-en">Project Brochure</span>
-          <span class="t-ar">بروشور المشروع</span>
-        </span>
         <h2 class="brochure-heading">
           <span class="t-en-block">All the details,<br>in one document.</span>
           <span class="t-ar-block">كل التفاصيل،<br>في وثيقة واحدة.</span>
