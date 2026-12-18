@@ -293,6 +293,14 @@
     .amen-name { font-size: 15px; font-weight: 300; color: var(--dark); line-height: 1.4; }
 
     /* ── BROCHURE ────────────────────────────────── */
+    .intro-logo { display: block; width: clamp(150px, 16vw, 210px); height: auto; mix-blend-mode: multiply; margin-bottom: clamp(36px, 5vh, 56px); }
+    .partners-section { padding: clamp(70px, 10vh, 110px) 0; background: var(--cream); }
+    .partners-inner { display: flex; align-items: center; justify-content: space-between; gap: 48px; border-top: 1px solid rgba(34,31,26,.1); padding-top: clamp(36px, 5vh, 56px); }
+    .partners-title { font-size: clamp(26px, 3vw, 40px); font-weight: 100; color: var(--dark); line-height: 1.15; }
+    .partner-item { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .partner-logo { width: clamp(150px, 16vw, 210px); height: auto; }
+    .partner-role { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--tan); }
+    @media (max-width: 700px) { .partners-inner { flex-direction: column; align-items: flex-start; gap: 28px; } }
     .brochure-section { padding: clamp(100px, 14vh, 160px) 0; background: var(--dark); }
     .brochure-inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(60px, 8vw, 120px); align-items: center; }
     .brochure-heading { font-size: clamp(32px, 4vw, 52px); font-weight: 100; color: var(--cream); line-height: 1.1; margin-bottom: 20px; }
@@ -477,6 +485,7 @@
 <!-- ══════════════ INTRO ══════════════ -->
 <section class="intro">
   <div class="container">
+    <img src="radisson-images/radisson-logo.png" alt="Radisson Suites &amp; Apt. Madinah" class="intro-logo reveal" />
     <h2 class="intro-heading reveal">
       <span class="t-en-block">A world brand.<br>Steps from the <em>Haram.</em></span>
       <span class="t-ar-block">علامة عالمية.<br>على خطوات من <em>الحرم.</em></span>
@@ -661,6 +670,22 @@
           <div class="b-num">14<span class="b-unit"> <span class="t-en">nights</span><span class="t-ar">ليلة</span></span></div>
           <div class="b-label"><span class="t-en">Free per year for owners</span><span class="t-ar">مجانية سنوياً للمالك</span></div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PARTNERS ══════════════ -->
+<section class="partners-section reveal" id="partners">
+  <div class="container">
+    <div class="partners-inner">
+      <h2 class="partners-title">
+        <span class="t-en-block">Project<br>partners</span>
+        <span class="t-ar-block">شركاء<br>المشروع</span>
+      </h2>
+      <div class="partner-item">
+        <img src="radisson-images/bfs.png" alt="BFS Architects" class="partner-logo" loading="lazy" />
+        <span class="partner-role"><span class="t-en">Architecture</span><span class="t-ar">التصميم المعماري</span></span>
       </div>
     </div>
   </div>
