@@ -307,12 +307,9 @@
     @media(max-width:768px){ .partners-grid { grid-template-columns: repeat(2,1fr); } .pcard:last-child { grid-column: 1/-1; } }
     #projects { background: #12100d; padding: clamp(90px,12vh,140px) 0; position: relative; overflow: hidden; }
     .pj { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(40px,6vw,96px); align-items: center; }
-    .pj-photo { position: relative; aspect-ratio: 4/5; overflow: hidden; }
-    .pj-photo img.pj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .pj-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,16,13,.55), transparent 45%); pointer-events: none; }
-    .pj-logo { position: absolute; z-index: 2; bottom: 24px; left: 24px; width: clamp(120px,12vw,160px); background: var(--cream); padding: 14px 18px; }
-    .pj-logo img { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
-    body.lang-ar .pj-logo { left: auto; right: 24px; }
+    .pj-photo { position: relative; aspect-ratio: 1/1; overflow: hidden; }
+    .pj-photo img.pj-img { width: 100%; height: 100%; object-fit: cover; object-position: 64% 50%; display: block; }
+        .pj-brand { display: block; height: clamp(54px,6vw,76px); width: auto; margin-bottom: 36px; }
     .pj-tag { font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: var(--tan); margin-bottom: 28px; display: flex; align-items: center; gap: 12px; }
     body.lang-ar .pj-tag { letter-spacing: 0; font-size: 14px; }
     .pj-tag::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brown); animation: ipdot 2.2s ease-in-out infinite; }
@@ -971,10 +968,10 @@
   <div class="container">
     <div class="pj">
       <div class="pj-photo reveal">
-        <img class="pj-img" src="radisson-images/exterior-night.jpg" alt="Radisson Suites Madinah" loading="lazy" />
-        <div class="pj-logo"><img src="radisson-images/radisson-logo.png" alt="Radisson Suites &amp; Apt. Madinah" /></div>
+        <img class="pj-img" src="radisson-images/hero-street.webp" alt="Radisson Suites Madinah" loading="lazy" />
       </div>
       <div class="reveal d1">
+        <img class="pj-brand" src="radisson-images/radisson-logo-white.png" alt="Radisson Suites &amp; Apt. Madinah" />
         <p class="pj-tag">
           <span class="t-en">Upcoming project · Early access</span>
           <span class="t-ar">مشروع قادم · أولوية التسجيل المبكر</span>
