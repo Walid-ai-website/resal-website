@@ -294,6 +294,17 @@
     .svc-row-icon svg { width: 26px; height: 26px; }
 
     /* ── ICONIC PROJECT ─────────────────────────────────── */
+    #partners { padding: clamp(80px,10vh,120px) 0; background: var(--cream2,#E8E0D6); }
+    .partners-hd { margin-bottom: clamp(48px,6vw,80px); }
+    .partners-heading { font-size: clamp(28px,3.2vw,44px); font-weight: 200; line-height: 1.15; margin-top: 8px; }
+    .partners-heading em { font-style: normal; color: var(--brown); }
+    .partners-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; border: 1px solid rgba(34,31,26,.1); }
+    .pcard { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: clamp(32px,4vw,52px) clamp(20px,3vw,40px); background: var(--cream2,#E8E0D6); transition: background .25s; }
+    .pcard:hover { background: var(--cream,#F2EDE6); }
+    .pcard-logo { max-width: 130px; max-height: 48px; width: 100%; height: auto; object-fit: contain; filter: grayscale(1) brightness(.4); opacity: .7; transition: opacity .25s, filter .25s; }
+    .pcard:hover .pcard-logo { filter: grayscale(1) brightness(.2); opacity: 1; }
+    .pcard-role { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--tan); }
+    @media(max-width:768px){ .partners-grid { grid-template-columns: repeat(2,1fr); } .pcard:last-child { grid-column: 1/-1; } }
     #projects { position: relative; min-height: 88vh; display: flex; align-items: center; overflow: hidden; background: #0e0d0b; }
     .ip-bg { position: absolute; inset: 0; }
     .ip-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .18; }
@@ -501,6 +512,7 @@
       <li><a href="#about"><span class="t-en">About</span><span class="t-ar">من نحن</span></a></li>
       <li><a href="#ourway"><span class="t-en">Our Way</span><span class="t-ar">طريقتنا</span></a></li>
       <li><a href="#services"><span class="t-en">Services</span><span class="t-ar">الخدمات</span></a></li>
+      <li><a href="#partners"><span class="t-en">Partners</span><span class="t-ar">الشركاء</span></a></li>
       <li><a href="#projects"><span class="t-en">Projects</span><span class="t-ar">المشاريع</span></a></li>
       <li><a href="#news"><span class="t-en">News</span><span class="t-ar">الأخبار</span></a></li>
       <li><a href="/team"><span class="t-en">The Team</span><span class="t-ar">الفريق</span></a></li>
@@ -526,6 +538,7 @@
   <a href="#about" class="ml"><span class="t-en">About</span><span class="t-ar">من نحن</span></a>
   <a href="#ourway" class="ml"><span class="t-en">Our Way</span><span class="t-ar">طريقتنا</span></a>
   <a href="#services" class="ml"><span class="t-en">Services</span><span class="t-ar">الخدمات</span></a>
+  <a href="#partners" class="ml"><span class="t-en">Partners</span><span class="t-ar">الشركاء</span></a>
   <a href="#projects" class="ml"><span class="t-en">Projects</span><span class="t-ar">المشاريع</span></a>
   <a href="#news" class="ml"><span class="t-en">News</span><span class="t-ar">الأخبار</span></a>
   <a href="/team" class="ml"><span class="t-en">The Team</span><span class="t-ar">الفريق</span></a>
@@ -928,6 +941,37 @@
         <span class="t-en">Get in Touch</span>
         <span class="t-ar">ابدأ استثمارك معنا</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ PARTNERS ════════ -->
+<section id="partners">
+  <div class="container">
+    <div class="partners-hd reveal">
+      <p class="eyebrow"><span class="t-en">Our Partners</span><span class="t-ar">شركاؤنا</span></p>
+      <h2 class="serif partners-heading">
+        <span class="t-en">Built alongside<br /><em>the very best.</em></span>
+        <span class="t-ar">بنيناه مع<br /><em>الأفضل.</em></span>
+      </h2>
+    </div>
+    <div class="partners-grid">
+      <div class="pcard reveal">
+        <img src="assets/partners/bfs.png" alt="BFS Architects" class="pcard-logo" />
+        <span class="pcard-role"><span class="t-en">Architecture</span><span class="t-ar">معمار</span></span>
+      </div>
+      <div class="pcard reveal d1">
+        <img src="assets/partners/midad.png" alt="Midad" class="pcard-logo" />
+        <span class="pcard-role"><span class="t-en">Strategic Partnership</span><span class="t-ar">شراكة استراتيجية</span></span>
+      </div>
+      <div class="pcard reveal d2">
+        <img src="assets/partners/proptech.png" alt="PropTech" class="pcard-logo" />
+        <span class="pcard-role"><span class="t-en">Technical Partner</span><span class="t-ar">الشريك التقني</span></span>
+      </div>
+      <div class="pcard reveal d4">
+        <img src="assets/partners/hamah.png" alt="Hamah Capital" class="pcard-logo" />
+        <span class="pcard-role"><span class="t-en">Investment</span><span class="t-ar">استثمار</span></span>
+      </div>
     </div>
   </div>
 </section>
