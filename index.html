@@ -305,39 +305,29 @@
     .pcard:hover .pcard-logo { filter: grayscale(1) brightness(.2); opacity: 1; }
     .pcard-role { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--tan); }
     @media(max-width:768px){ .partners-grid { grid-template-columns: repeat(2,1fr); } .pcard:last-child { grid-column: 1/-1; } }
-    #projects { position: relative; min-height: 88vh; display: flex; align-items: center; overflow: hidden; background: #0e0d0b; }
-    .ip-bg { position: absolute; inset: 0; }
-    .ip-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .18; }
-    .ip-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(10,9,8,.97) 0%, rgba(40,36,32,.80) 55%, rgba(100,72,46,.35) 100%); }
-    .ip-pattern { position: absolute; inset: 0; background-image: url('pattern.svg'); background-size: 160% 160%; background-repeat: no-repeat; background-position: center center; opacity: .04; pointer-events: none; }
-    .ip-lines { position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, transparent, transparent 119px, rgba(174,149,115,.04) 120px); pointer-events: none; }
-    .ip-content { position: relative; z-index: 2; text-align: center; max-width: 760px; margin: 0 auto; padding: 120px 0; }
-    .ip-label { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 52px; }
-    .ip-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--brown); animation: ipdot 2.2s ease-in-out infinite; }
-    @keyframes ipdot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.3;transform:scale(.6)} }
-    .ip-label-text { font-size: 13px; letter-spacing: .32em; text-transform: uppercase; color: var(--tan); }
-    .ip-eyebrow { font-size: clamp(13px, 1.1vw, 15px); letter-spacing: .3em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 20px; }
-    .ip-title { font-family: '29LT Azer', sans-serif; font-size: clamp(58px, 8.5vw, 128px); font-weight: 200; color: var(--white); line-height: .95; margin-bottom: 40px; }
-    .ip-title em { font-style: italic; color: var(--tan); display: block; }
-    .ip-rule { width: 56px; height: 1px; background: linear-gradient(90deg, transparent, var(--tan), transparent); margin: 0 auto 36px; opacity: .6; }
-    .ip-desc { font-size: 17px; line-height: 1.86; color: rgba(255,255,255,.5); max-width: 540px; margin: 0 auto 52px; }
-    .ip-cta { display: inline-flex; align-items: center; gap: 16px; padding: 16px 44px; border: 1px solid rgba(174,149,115,.4); color: var(--tan); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; transition: all .3s var(--ease); }
+    #projects { background: #12100d; padding: clamp(90px,12vh,140px) 0; position: relative; overflow: hidden; }
+    .pj { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(40px,6vw,96px); align-items: center; }
+    .pj-photo { position: relative; aspect-ratio: 4/5; overflow: hidden; }
+    .pj-photo img.pj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pj-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,16,13,.55), transparent 45%); pointer-events: none; }
+    .pj-logo { position: absolute; z-index: 2; bottom: 24px; left: 24px; width: clamp(120px,12vw,160px); background: var(--cream); padding: 14px 18px; }
+    .pj-logo img { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
+    body.lang-ar .pj-logo { left: auto; right: 24px; }
+    .pj-tag { font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: var(--tan); margin-bottom: 28px; display: flex; align-items: center; gap: 12px; }
+    body.lang-ar .pj-tag { letter-spacing: 0; font-size: 14px; }
+    .pj-tag::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brown); animation: ipdot 2.2s ease-in-out infinite; }
+    .pj-title { font-family: '29LT Azer', sans-serif; font-size: clamp(44px,5.6vw,84px); font-weight: 100; color: var(--cream); line-height: 1; margin-bottom: 28px; }
+    .pj-title em { font-style: normal; color: var(--tan); display: block; }
+    .pj-desc { font-size: 17px; line-height: 1.8; color: rgba(242,237,230,.55); max-width: 460px; margin-bottom: 44px; }
+    .pj-facts { display: flex; flex-wrap: wrap; gap: 28px clamp(28px,4vw,56px); padding: 30px 0; margin-bottom: 44px; border-top: 1px solid rgba(242,237,230,.1); border-bottom: 1px solid rgba(242,237,230,.1); }
+    .pj-fact b { display: block; font-family: '29LT Azer', sans-serif; font-weight: 100; font-size: clamp(32px,3.4vw,46px); color: var(--cream); line-height: 1; margin-bottom: 8px; }
+    .pj-fact span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--tan); }
+    body.lang-ar .pj-fact span { letter-spacing: 0; font-size: 13px; }
+    .pj-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+    .ip-cta { display: inline-flex; align-items: center; gap: 16px; padding: 16px 40px; border: 1px solid rgba(174,149,115,.4); color: var(--tan); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; transition: all .3s var(--ease); }
     .ip-cta:hover { background: var(--brown); border-color: var(--brown); color: var(--white); }
-    .ip-glyph { position: absolute; font-family: '29LT Azer', sans-serif; font-size: clamp(280px, 36vw, 560px); font-weight: 100; color: rgba(124,93,59,.055); line-height: 1; pointer-events: none; user-select: none; top: 50%; right: -40px; transform: translateY(-50%); z-index: 1; }
-    body.lang-ar .ip-glyph { right: auto; left: -40px; }
-    .ip-corner { position: absolute; width: 60px; height: 60px; border-color: rgba(174,149,115,.18); border-style: solid; }
-    .ip-corner-tl { top: 40px; left: 40px; border-width: 1px 0 0 1px; }
-    .ip-corner-tr { top: 40px; right: 40px; border-width: 1px 1px 0 0; }
-    .ip-corner-bl { bottom: 40px; left: 40px; border-width: 0 0 1px 1px; }
-    .ip-corner-br { bottom: 40px; right: 40px; border-width: 0 1px 1px 0; }
-    @media (max-width: 768px) {
-      .ip-corner { width: 28px; height: 28px; }
-      .ip-corner-tl { top: 20px; left: 20px; right: auto; bottom: auto; }
-      .ip-corner-tr { top: 20px; right: 20px; left: auto; bottom: auto; }
-      .ip-corner-bl { bottom: 20px; left: 20px; top: auto; right: auto; }
-      .ip-corner-br { bottom: 20px; right: 20px; top: auto; left: auto; }
-      .ip-content { padding: 100px 0; }
-    }
+    .ip-cta.solid { background: var(--brown); border-color: var(--brown); color: var(--white); }
+    @media (max-width: 860px) { .pj { grid-template-columns: 1fr; } .pj-photo { aspect-ratio: 4/3; } }
 
     /* ── NEWS ───────────────────────────────────────────── */
     #news { padding: 128px 0; background: var(--white); }
@@ -978,51 +968,34 @@
 
 <!-- ════════ ICONIC PROJECT ════════ -->
 <section id="projects">
-  <div class="ip-bg">
-    <img src="hero-poster.jpg" alt="أحدث مشاريع مطور عقاري في المدينة المنورة" aria-hidden="true" />
-    <div class="ip-overlay"></div>
-    <div class="ip-pattern"></div>
-    <div class="ip-lines"></div>
-  </div>
-
-  <div class="ip-corner ip-corner-tl" aria-hidden="true"></div>
-  <div class="ip-corner ip-corner-tr" aria-hidden="true"></div>
-  <div class="ip-corner ip-corner-bl" aria-hidden="true"></div>
-  <div class="ip-corner ip-corner-br" aria-hidden="true"></div>
-
-  <div class="ip-glyph" aria-hidden="true">م</div>
-
   <div class="container">
-    <div class="ip-content reveal">
-      <div class="ip-label">
-        <span class="ip-dot"></span>
-        <span class="ip-label-text t-en-block">AlMadinah AlMunawwarah, Saudi Arabia · 2026</span>
-        <span class="ip-label-text t-ar-block">المدينة المنورة · ٢٠٢٦</span>
+    <div class="pj">
+      <div class="pj-photo reveal">
+        <img class="pj-img" src="radisson-images/exterior-night.jpg" alt="Radisson Suites Madinah" loading="lazy" />
+        <div class="pj-logo"><img src="radisson-images/radisson-logo.png" alt="Radisson Suites &amp; Apt. Madinah" /></div>
       </div>
-
-      <p class="ip-eyebrow t-en-block">Upcoming Project · Limited Early Access</p>
-      <p class="ip-eyebrow t-ar-block">مشروع سكني قادم · أولوية التسجيل المبكر</p>
-
-      <h2 class="ip-title t-en-block">Be <em>First</em></h2>
-      <h2 class="ip-title t-ar-block"><em>كن في المقدمة</em></h2>
-
-      <div class="ip-rule"></div>
-
-      <p class="ip-desc">
-        <span class="t-en">Resal's first development in AlMadinah AlMunawwarah — a landmark residential project. Founder's Club members get priority access to units, pricing, and project milestones before public launch.</span>
-        <span class="t-ar">أولى أيقونات رسال كـ <strong>مطور عقاري المدينة المنورة</strong> — مشروع سكني واستثماري متكامل. انضم لنادي المؤسسين للحصول على أولوية حجز الوحدات والأسعار التنافسية.</span>
-      </p>
-
-      <!-- CTAs -->
-      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
-        <a href="/radisson" class="ip-cta">
-          <span class="t-en">View Project →</span>
-          <span class="t-ar">← تفاصيل المشروع</span>
-        </a>
-        <a href="#contact" class="ip-cta" style="background:transparent;border:1px solid rgba(174,149,115,.35);color:rgba(255,255,255,.65);">
-          <span class="t-en">Register Interest</span>
-          <span class="t-ar">سجّل اهتمامك</span>
-        </a>
+      <div class="reveal d1">
+        <p class="pj-tag">
+          <span class="t-en">Upcoming project · Early access</span>
+          <span class="t-ar">مشروع قادم · أولوية التسجيل المبكر</span>
+        </p>
+        <h2 class="pj-title">
+          <span class="t-en-block">Radisson<em>Suites Madinah</em></span>
+          <span class="t-ar-block">راديسون<em>سويتس المدينة</em></span>
+        </h2>
+        <p class="pj-desc">
+          <span class="t-en">Hotel suites and apartments under the Radisson brand, minutes from the Prophet's Mosque. Register now for priority access to units and pricing before public launch.</span>
+          <span class="t-ar">أجنحة وشقق فندقية بعلامة راديسون على خطوات من المسجد النبوي. سجّل الآن للحصول على أولوية اختيار الوحدات والأسعار قبل الإطلاق.</span>
+        </p>
+        <div class="pj-facts">
+          <div class="pj-fact"><b>180</b><span class="t-en">Hotel suites</span><span class="t-ar">جناح فندقي</span></div>
+          <div class="pj-fact"><b>4 <small style="font-size:.45em"><span class="t-en">min</span><span class="t-ar">دقائق</span></small></b><span class="t-en">To the Haram</span><span class="t-ar">إلى الحرم</span></div>
+          <div class="pj-fact"><b>10–15%</b><span class="t-en">Expected ROI</span><span class="t-ar">عائد متوقع</span></div>
+        </div>
+        <div class="pj-ctas">
+          <a href="/radisson" class="ip-cta solid"><span class="t-en">View Project →</span><span class="t-ar">← تفاصيل المشروع</span></a>
+          <a href="#contact" class="ip-cta"><span class="t-en">Register Interest</span><span class="t-ar">سجّل اهتمامك</span></a>
+        </div>
       </div>
     </div>
   </div>
